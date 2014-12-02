@@ -14,6 +14,8 @@
 
 3. **Tool for designing a app mockup or user interface:** http://balsamiq.com/products/mockups/
 
+4. Webstyling for ourwebpage: http://foundation.zurb.com/docs/components/flex_video.html
+
 # Tips 
 
 1. Anything unclear, then Youtube is the way to go, far more faster and better than Google in many cases
