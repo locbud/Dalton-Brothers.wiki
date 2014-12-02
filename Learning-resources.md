@@ -6,6 +6,7 @@
 **Install RVM to install Ruby On Rails:** ailshttps://www.youtube.com/watch?v=l5FzXFvoVw4
 
 # Links
+0. **Apps?** https://www.youtube.com/watch?v=fEgu7wcpJI0
 
 1. **Github tutorials:** http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
 
