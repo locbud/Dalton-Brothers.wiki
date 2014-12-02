@@ -1,0 +1,1 @@
+Anh em post mấy cái link chi hay để học hỏi đây nghe, ví dụ như link làm răng dùng git, hay là tutorial ruby on rails j đó , link sex hay girl xinh  thì càng tốt
