@@ -3,7 +3,6 @@ In this section we summarize key points about Github flow which our team will fo
 * Branch whenever working on a new feature, a new enhancement or a new fix. New branch must be created off of master. Branch name must be descriptive.
 * Commit locally and push your work to the server regularly (**to the branch you are working on, not to master**). 
 * Make pull requests with the following reasons:
-
 1. Needing feedbacks.
 2. Needing helps or discussions.
 3. Being ready to merge, needing QA review from peers in team.
