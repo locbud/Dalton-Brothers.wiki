@@ -1,6 +1,6 @@
 In this section, we summarise some key points about GitHub flow which our team will follow to make sure that the our personal and team use of Github will be consistent, effective, efficient and importantly simple enough to carry out (_More details with thorough explanations about GitHub flow can be found in articles listed in references_).
 * Master is always deployable.
-* Branch whenever working on a new feature, a new enhancement or a new fix. New branch must be created off of master. Branch name must be descriptive.
+* Branch whenever working on a new feature, a new enhancement or a new fix. New branch must be created off of master. Branch naming conventions are mentioned at the bottom of the page.
 * Commit locally and push your work to the server regularly (**to the branch you are working on, not to master**). 
 * Make pull requests with the following reasons:
     * Needing feedbacks.
@@ -19,9 +19,9 @@ In this section, we summarise some key points about GitHub flow which our team w
 **Note:** This GitHub flow is applied to all research/documenting and project development works, except that we do not have CI for research work, prototyping or documenting stuff (instead we have checklists for them). This GitHub flow must be applied to all of these kinds of work to ensure master branch is always safe under any circumstance.
 
 **Branch Naming Conventions:**
-    * Descriptive 
-    * Use hyphen to separate word tokens
-    * Start branch name with what kind of the work is (e.g.research, develop, prototype, document)
+* Descriptive 
+* Use hyphen to separate word tokens
+* Start branch name with what kind of the work is (e.g.research, develop, prototype, document)
 
 **References:**
 
