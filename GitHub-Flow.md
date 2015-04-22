@@ -10,6 +10,7 @@ In this section we summarize key points about Github flow which our team will fo
 (Vote with ⅔ majority for common consensus - important ones should be discussed with our supervisor or client).
 
 Once:
+
 1. the  pull request review has been complete with all problems being correctly resolved,
 2. the change or feature has been signed off by the product owner,
 3. and the branch passes Continuous Integration (CI)
