@@ -9,13 +9,13 @@ In this section we summarize key points about Github flow which our team will fo
 
 (Vote with ⅔ majority for common consensus - important ones should be discussed with our supervisor or client).
 
-**_Once:_**
+Once:
 
 1. the pull request review has been complete with all problems being correctly resolved,
 2. the change or feature has been signed off by the product owner,
 3. and the branch passes Continuous Integration (CI),
 
-**_the one who worked on that branch is then allowed to merge his work to the master for a deployment._**
+the one who worked on that branch is then allowed to merge his work to the master for a deployment.
 
 **Note:** This GitHub flow is applied to all research/documenting and project development works, except that we do not have CI for research work, prototyping or documenting stuff (instead we have checklists for them). This GitHub flow must be applied to all of these kinds of work to ensure master branch is always safe under any circumstance.
 
