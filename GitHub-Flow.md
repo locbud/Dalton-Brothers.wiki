@@ -11,9 +11,9 @@ In this section, we summarise some key points about GitHub flow which our team w
 
 * Once:
 
-    1. the pull request review has been complete with all problems being correctly resolved,
-    2. the change or feature has been signed off by the product owner,
-    3. and the branch passes Continuous Integration (CI),
+    * the pull request review has been complete with all problems being correctly resolved,
+    * the change or feature has been signed off by the product owner,
+    * and the branch passes Continuous Integration (CI),
 
     the one who worked on that branch is allowed to merge his work to the master for a deployment.
 
