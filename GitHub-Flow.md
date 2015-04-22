@@ -1,4 +1,4 @@
-In this section, we summarise some key points about GitHub flow which our team will follow to make sure that the our personal and team use of Github will be consistent, effective, efficient and importantly simple enough to carry out (More details with thorough explanations about GitHub flow can be found in articles listed in references).
+In this section, we summarise some key points about GitHub flow which our team will follow to make sure that the our personal and team use of Github will be consistent, effective, efficient and importantly simple enough to carry out (_More details with thorough explanations about GitHub flow can be found in articles listed in references_).
 * Master is always deployable.
 * Branch whenever working on a new feature, a new enhancement or a new fix. New branch must be created off of master. Branch name must be descriptive.
 * Commit locally and push your work to the server regularly (**to the branch you are working on, not to master**). 
