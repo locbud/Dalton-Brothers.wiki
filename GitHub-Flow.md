@@ -7,7 +7,7 @@ In this section, we summarise some key points about GitHub flow which our team w
     * Needing helps or discussions
     * Being ready to merge, needing QA review from peers in team.
 
-(Vote with ⅔ majority for common consensus - important ones should be discussed with our supervisor or client).
+    (Vote with ⅔ majority for common consensus - important ones should be discussed with our supervisor or client).
 
 * Once:
 
