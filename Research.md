@@ -1,4 +1,4 @@
 # Research
-## Research topics
-## Documenting standards
-## Research review checklists
+## Research Topics
+## Documenting Standards
+## Research Review Checklists
