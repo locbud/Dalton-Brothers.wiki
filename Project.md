@@ -5,10 +5,10 @@ Flow chart, design, general architectures.}
 ## How to use?
 General transaction supports by app
 Advanced use if any ?
-## Defect tracking guidelines ?
-## Coding standards ?
-## Testing guidelines ?
+## Defect Tracking Guidelines
+## Coding Standards
+## Testing Guidelines
 ## Checklists
-### Code review checklist
-### UI review checklist
-### APIs review checklist
+1. Code Review Checklists
+2. UI review checklist
+3. APIs review checklist
