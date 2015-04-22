@@ -1,1 +1,0 @@
-Firstly, lets make it like a blog for the time being.
