@@ -8,7 +8,6 @@ In this section, we summarise some key points about GitHub flow which our team w
     * Being ready to merge, needing QA review from peers in team.
 
     (Vote with ⅔ majority for common consensus - important ones should be discussed with our supervisor or client).
-
 * Once:
 
     * the pull request review has been complete with all problems being correctly resolved,
