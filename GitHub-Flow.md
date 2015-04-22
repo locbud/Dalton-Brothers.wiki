@@ -18,5 +18,7 @@ The one who worked on that branch is then allowed to merge his work to the maste
 Note: This GitHub flow is applied to all research/documenting and project development works, except that we do not have CI for research work, prototyping or documenting stuff (instead we have checklists for them). This GitHub flow must be applied to all of these kinds of work to ensure master branch is always safe under any circumstance.
 
 References: 
+
 [http://scottchacon.com/2011/08/31/github-flow.html/ ](https://guides.github.com/introduction/flow/ )
+
 [https://guides.github.com/introduction/flow/ ](https://guides.github.com/introduction/flow/ )
