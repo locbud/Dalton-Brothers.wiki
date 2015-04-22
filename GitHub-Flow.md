@@ -18,6 +18,11 @@ In this section, we summarise some key points about GitHub flow which our team w
 
 **Note:** This GitHub flow is applied to all research/documenting and project development works, except that we do not have CI for research work, prototyping or documenting stuff (instead we have checklists for them). This GitHub flow must be applied to all of these kinds of work to ensure master branch is always safe under any circumstance.
 
+**Branch Naming Conventions:*
+    * Descriptive 
+    * Use hyphen to separate word tokens
+    * Start branch name with what kind of the work is (e.g.research, develop, prototype, document)
+
 **References:**
 
 [http://scottchacon.com/2011/08/31/github-flow.html/ ](https://guides.github.com/introduction/flow/ )
